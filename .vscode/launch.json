@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",        // 调试类型：Node.js
+      "request": "launch",   // 启动式调试（无需手动先执行npm脚本）
+      "name": "调试npm run dev", // 配置名称（VSCode调试面板显示，可自定义，比如改“调试npm run start”）
+      "runtimeExecutable": "npm",// 运行时执行npm命令（核心：告诉VSCode用npm启动）
+      "runtimeArgs": ["run", "dev"],// npm的参数：对应npm run dev（把dev改成你的脚本名即可）
+      "console": "integratedTerminal",// 日志输出到VSCode内置终端（和你手动输npm的终端一致）
+      "skipFiles": ["<node_internals>/**"],// 跳过Node内置核心文件，只调试自己的代码
+      "env": { // 可选：自定义调试时的环境变量，代码中用process.env.XXX获取
+        "NODE_ENV": "development",
+        "PORT": "3000"
+      }
+    }
+  ]
+}

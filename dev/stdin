@@ -1,0 +1,11 @@
+10
+h1 s1 c1 d1 h2
+h1 s1 c1 d1 h3
+h2 s2 c2 d2 h1
+h2 s2 c2 d2 h3
+h1 s1 c1 d2 h2
+h1 s1 c1 d3 h3
+h1 s2 c3 d4 h5
+h2 s3 c4 d5 h6
+h1 s1 c2 d2 h3
+h1 s1 c2 d2 h1
